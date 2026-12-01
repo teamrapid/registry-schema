@@ -1,0 +1,32 @@
+site_name: RAPID Registry Schema
+site_url: https://rapidteam.org/registry-schema/
+repo_url: https://github.com/teamrapid/registry-schema
+repo_name: teamrapid/registry-schema
+edit_uri: ""
+docs_dir: docs
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+nav:
+  - Home: index.md
+  - Schema reference: elements/index.md
+  - Terminologies: terminology.md
+  - Survey alignment: survey-alignment.md
+  - RareLink and RD-CDM: rarelink-alignment.md
+  - Governance metadata: governance.md
+  - Upstream request (valuesets): upstream/linkml-valuesets-meanings.md

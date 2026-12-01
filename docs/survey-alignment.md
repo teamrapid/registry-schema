@@ -3,7 +3,7 @@
 Several groups have already done careful work on what rare disease registries
 should ask patients and families. This page shows how three of those survey
 sets line up with the RAPID Registry Schema, as worked examples of the schema
-in use. The alignments live in [`examples/instruments/`](../examples/instruments/).
+in use. The alignments live in [`examples/instruments/`](https://github.com/teamrapid/registry-schema/tree/main/examples/instruments).
 
 These alignments describe where each survey's answers would land in the
 schema. They are not a request for anyone to change their surveys: RAPID

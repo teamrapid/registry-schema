@@ -16,6 +16,11 @@ It is also aligned element by element with the rare disease common data model
 
 ## Documentation
 
+Published at **https://rapidteam.org/registry-schema/** (also reachable as
+teamrapid.github.io/registry-schema). Build it locally with
+`./scripts/build_site.sh`; the `Publish documentation site` workflow rebuilds
+it on every push to `main`.
+
 - [docs/terminology.md](docs/terminology.md) — which vocabulary each value
   uses, how codes are checked, and setting up BioPortal.
 - [docs/survey-alignment.md](docs/survey-alignment.md) — the GRDR common data

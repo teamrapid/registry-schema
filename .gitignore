@@ -7,3 +7,7 @@ cache/
 
 # Local reference material, never committed
 local/
+docs/elements/
+site/
+docs/rapid_registry.schema.json
+docs/rapid_registry.owl.ttl

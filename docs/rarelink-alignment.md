@@ -38,7 +38,7 @@ loaded into RAPID without losing anything, and a RAPID record can be exported
 to RD-CDM.
 
 The element-by-element crosswalk is
-[`mappings/rd_cdm_to_rapid.sssom.tsv`](../mappings/rd_cdm_to_rapid.sssom.tsv),
+[`mappings/rd_cdm_to_rapid.sssom.tsv`](https://github.com/teamrapid/registry-schema/blob/main/mappings/rd_cdm_to_rapid.sssom.tsv),
 in SSSOM format: each RD-CDM element (`rdcdm:6.1.11`), its code, the RAPID
 `Class.slot` that holds it, and whether the match is exact or close.
 `tests/test_rd_cdm_crosswalk.py` checks that all 79 elements are mapped
