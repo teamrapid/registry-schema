@@ -18,6 +18,9 @@ It is also aligned element by element with the rare disease common data model
 
 - [docs/terminology.md](docs/terminology.md) — which vocabulary each value
   uses, how codes are checked, and setting up BioPortal.
+- [docs/survey-alignment.md](docs/survey-alignment.md) — the GRDR common data
+  elements, GenomeConnect and RARE-X surveys aligned to the schema as worked
+  examples, and how each group's terms are respected.
 - [docs/governance.md](docs/governance.md) — Data Inventory entries, the
   program-wide patient index, and consent status, as the RAPID Associate
   Performer Agreement requires.
@@ -194,6 +197,8 @@ not be published, such as the RAPID Associate Performer Agreement.
 - `examples/valid/` — a synthetic Rett syndrome participant covering
   demographics, consent, family, diagnosis, phenotypes, medication, a vital
   sign, a curated genetic test with its raw report, and an EEG.
+- `examples/instruments/` — existing rare disease survey sets aligned to the
+  schema (GRDR, GenomeConnect, RARE-X); see docs/survey-alignment.md.
 - `examples/invalid/` — files that fail structural validation.
 - `examples/invalid_terms/` — files that pass structural validation but fail
   the ontology bindings.

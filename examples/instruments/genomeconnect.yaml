@@ -1,0 +1,75 @@
+# Module-level alignment of ClinGen's GenomeConnect patient registry to the
+# RAPID Registry Schema.
+#
+# GenomeConnect's site and survey content are copyright ClinGen's GenomeConnect,
+# and its terms ask that content not be reused without written permission. This
+# file therefore describes each module in our own words, from the published
+# papers and the public description at genomeconnect.org, and reproduces no
+# question wording. An item-level alignment would follow GenomeConnect's
+# permission; see docs/survey-alignment.md.
+#
+# GenomeConnect's approach — patient-friendly questions organized by body
+# system, mapped behind the scenes to HPO terms, with curated genetic results
+# shared to ClinVar — is a close model for RAPID's own patient-reported data.
+questionnaires:
+- id: rapid:instrument/genomeconnect-registration
+  name: GenomeConnect registration and consent
+  instrument_type: CUSTOM_SURVEY_FORM
+  publisher: ClinGen (Clinical Genome Resource), GenomeConnect
+  source_url: https://www.genomeconnect.org
+  citations: &gc_citations
+    - "Kirkpatrick BE, Riggs ER, Azzariti DR, et al. GenomeConnect: matchmaking between patients, clinical laboratories and researchers to improve genomic knowledge. Hum Mutat. 2015;36(10):974-978. doi:10.1002/humu.22838. PMID:26178529"
+    - "Savatt JM, Azzariti DR, Faucett WA, et al. ClinGen's GenomeConnect Registry Enables Patient-Centered Data Sharing. Hum Mutat. 2018;39(11):1668-1676. doi:10.1002/humu.23633. PMID:30311371"
+  terms_of_use: &gc_terms >-
+    Copyright ClinGen's GenomeConnect; reuse of site content needs their written
+    permission. Aligned at module level only, without question wording.
+  intended_respondents: [PATIENT, PARENT, LEGAL_GUARDIAN]
+  maps_to:
+    - Participant
+    - Consent
+    - Demography
+    - Diagnosis.condition_concept
+    - Consent.contact_for_research
+
+- id: rapid:instrument/genomeconnect-test-report
+  name: GenomeConnect genetic test report upload and curation
+  instrument_type: CUSTOM_SURVEY_FORM
+  publisher: ClinGen (Clinical Genome Resource), GenomeConnect
+  source_url: https://www.genomeconnect.org
+  citations: *gc_citations
+  terms_of_use: *gc_terms
+  intended_respondents: [PATIENT, PARENT, LEGAL_GUARDIAN, CURATOR]
+  maps_to:
+    - DocumentFile
+    - GeneticTest
+    - GeneticFinding
+    - GeneticTest.performing_laboratory
+    - GeneticFinding.acmg_classification
+
+- id: rapid:instrument/genomeconnect-general-health
+  name: GenomeConnect General Health Survey
+  instrument_type: CUSTOM_SURVEY_FORM
+  publisher: ClinGen (Clinical Genome Resource), GenomeConnect
+  source_url: https://www.genomeconnect.org
+  citations: *gc_citations
+  terms_of_use: *gc_terms
+  intended_respondents: [PATIENT, PARENT, LEGAL_GUARDIAN]
+  maps_to:
+    - PhenotypicFeature.phenotype
+    - PhenotypicFeature.excluded
+    - Condition
+    - Person.gestational_age_at_birth
+
+- id: rapid:instrument/genomeconnect-sub-surveys
+  name: GenomeConnect focused sub-surveys (development, seizure, cancer, heart, prenatal)
+  instrument_type: CUSTOM_SURVEY_FORM
+  publisher: ClinGen (Clinical Genome Resource), GenomeConnect
+  source_url: https://www.genomeconnect.org
+  citations: *gc_citations
+  terms_of_use: *gc_terms
+  intended_respondents: [PATIENT, PARENT, LEGAL_GUARDIAN]
+  maps_to:
+    - PhenotypicFeature
+    - Condition
+    - DrugExposure
+    - PhysiologicalSignalRecording

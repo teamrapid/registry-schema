@@ -679,6 +679,9 @@ classes:
       age_category:
         range: AgeCategoryEnum
         description: Age group at the time of data capture (RD-CDM 3.4).
+      clinical_trial_participation:
+        range: ClinicalTrialParticipationEnum
+        description: Past or current clinical trial participation (GRDR043, GRDR044).
       consents:
         range: Consent
         multivalued: true
@@ -728,6 +731,10 @@ classes:
         description: Highest education level, where collected. Optional.
       insurance_type:
         description: Health insurance coverage type, where collected. Optional.
+      household_size:
+        range: integer
+        minimum_value: 1
+        description: Number of people in the household, where collected (GRDR025). Optional.
 
   Address:
     is_a: ParticipantRecord
@@ -1358,6 +1365,34 @@ classes:
         description: >-
           Owner's copyright or licence notice for a third-party instrument,
           copied verbatim. Never reproduce the instrument's items.
+      publisher:
+        description: Organization that maintains the instrument or survey.
+      source_url:
+        range: uri
+        description: Where the instrument or its documentation is published.
+      citations:
+        multivalued: true
+        description: Publications describing the instrument (author, year, journal, DOI or PMID).
+      terms_of_use:
+        description: >-
+          How the instrument's content may be reused, in brief, e.g. a licence
+          or "reuse needs written permission". Says why items are or are not
+          reproduced in an alignment.
+      third_party_owned:
+        range: boolean
+        description: >-
+          True for an instrument owned by a third party (e.g. Vineland-3,
+          CBCL, PROMIS), whether free or commercially licensed. Its items are
+          not reproduced in an alignment; its owner's terms govern any use.
+      item_count:
+        range: integer
+        description: Number of items, where the items themselves are not listed.
+      maps_to:
+        multivalued: true
+        description: >-
+          Schema classes or Class.slot targets the instrument's answers populate,
+          for an alignment recorded at instrument level.
+        pattern: "^[A-Z][A-Za-z]+(\\.[a-z_]+)?$"
       items:
         range: QuestionnaireItem
         multivalued: true
@@ -1371,13 +1406,24 @@ classes:
       link_id:
         identifier: true
         description: Identifier of the item, unique within its questionnaire.
+      section:
+        description: Section or module of the instrument the item belongs to.
       text:
+        description: >-
+          The item's wording, or for an alignment of someone else's instrument,
+          a short concept name in place of the wording.
       item_code:
         range: LoincConcept
         inlined: true
         description: LOINC question code, where the item has one.
       answer_type:
         range: AnswerTypeEnum
+      maps_to:
+        multivalued: true
+        description: Class.slot targets this item's answer populates.
+        pattern: "^[A-Z][A-Za-z]+\\.[a-z_]+$"
+      alignment_note:
+        description: How the item maps, or why it has no target.
 
   QuestionnaireResponse:
     is_a: ParticipantRecord
@@ -3054,4 +3100,11 @@ enums:
       BACHELORS_DEGREE:
       MASTERS_DEGREE:
       DOCTORAL_OR_PROFESSIONAL_DEGREE:
+      UNKNOWN:
+
+  ClinicalTrialParticipationEnum:
+    permissible_values:
+      NEVER:
+      PAST:
+      CURRENT:
       UNKNOWN:

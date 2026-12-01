@@ -1,0 +1,415 @@
+# Alignment of the NIH/NCATS GRDR Common Data Elements (75 in the 2015 paper,
+# 76 entries on the published form, which repeats ID GRDR060) to the RAPID
+# Registry Schema.
+#
+# Source: GRDR form on medical-data-models.org (https://medical-data-models.org/12573),
+# copyright GRDR, licensed CC BY-NC 3.0. Element IDs and short concept names
+# are listed for alignment with attribution; question wording and answer
+# lists are not reproduced. Elements without a GRDR ID on the published form
+# have descriptive link_ids. This file is shared under CC BY-NC 3.0, not the
+# repository's MIT licence.
+#
+# Items without maps_to have no target in the schema; alignment_note says why.
+questionnaires:
+- id: rapid:instrument/grdr-cde
+  name: NIH/NCATS GRDR Common Data Elements
+  instrument_type: STANDARD_INSTRUMENT
+  publisher: NIH/NCATS Office of Rare Diseases Research, Global Rare Diseases Patient Registry Data Repository
+    (GRDR)
+  source_url: https://medical-data-models.org/12573
+  citations:
+  - 'Rubinstein YR, McInnes P. NIH/NCATS/GRDR Common Data Elements: a leading force for standardized data
+    collection. Contemp Clin Trials. 2015;42:78-80. doi:10.1016/j.cct.2015.03.003. PMID:25797358'
+  terms_of_use: Copyright GRDR. The form on medical-data-models.org is published under Creative Commons
+    BY-NC 3.0. This alignment lists each element by ID and a short concept name only; it does not reproduce
+    question wording or answer lists.
+  intended_respondents:
+  - PATIENT
+  - PARENT
+  - LEGAL_GUARDIAN
+  items:
+  - link_id: contact_first_name
+    section: Current contact information
+    text: First name (as on birth certificate or passport)
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: contact_last_name
+    section: Current contact information
+    text: Last name
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: contact_middle_name
+    section: Current contact information
+    text: Middle name
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: contact_street_address
+    section: Current contact information
+    text: Street address
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: contact_city
+    section: Current contact information
+    text: City
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: GRDR005
+    section: Current contact information
+    text: State or province
+    maps_to:
+    - Address.state_or_region
+  - link_id: GRDR006
+    section: Current contact information
+    text: Zip or postal code
+    maps_to:
+    - Address.postal_code
+    alignment_note: Stored as the first three digits of a US ZIP code only
+  - link_id: GRDR007
+    section: Current contact information
+    text: Country
+    maps_to:
+    - Address.country
+  - link_id: contact_email
+    section: Current contact information
+    text: Email address
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: contact_primary_phone
+    section: Current contact information
+    text: Primary phone
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: contact_registrar
+    section: Current contact information
+    text: Registrar (yes/no)
+    alignment_note: Registry administration; no target
+  - link_id: contact_data_entered_by
+    section: Current contact information
+    text: Name of person entering data
+    alignment_note: 'Not stored: direct identifier, kept by the registry and the Linkage Honest Broker'
+  - link_id: GRDR008
+    section: Current contact information
+    text: Self-completion
+    maps_to:
+    - ParticipantRecord.reported_by_role
+    alignment_note: PATIENT when self-completed
+  - link_id: GRDR009
+    section: Current contact information
+    text: Proxy relationship
+    maps_to:
+    - ParticipantRecord.reported_by_role
+    alignment_note: PARENT, LEGAL_GUARDIAN or CAREGIVER
+  - link_id: contact_consent_adult
+    section: Current contact information
+    text: Consent given (18 or older)
+    maps_to:
+    - Consent.consent_type
+    alignment_note: INFORMED_CONSENT
+  - link_id: contact_assent
+    section: Current contact information
+    text: Assent (under 18 or not competent)
+    maps_to:
+    - Consent.consent_type
+    alignment_note: ASSENT
+  - link_id: GRDR010
+    section: Socio-demographic
+    text: Date of birth
+    maps_to:
+    - Person.date_of_birth
+  - link_id: GRDR011
+    section: Socio-demographic
+    text: Vital status
+    maps_to:
+    - Person.vital_status
+  - link_id: death_year
+    section: Socio-demographic
+    text: Year of death
+    maps_to:
+    - Death.year_of_death
+  - link_id: GRDR013
+    section: Socio-demographic
+    text: Sex
+    maps_to:
+    - Demography.sex
+  - link_id: GRDR014
+    section: Socio-demographic
+    text: Race
+    maps_to:
+    - Demography.race
+  - link_id: GRDR015
+    section: Socio-demographic
+    text: Hispanic or Latino ethnicity
+    maps_to:
+    - Demography.ethnicity
+  - link_id: GRDR050
+    section: Socio-demographic
+    text: Nationality
+    alignment_note: No target yet; candidate for Demography
+  - link_id: GRDR016
+    section: Socio-demographic
+    text: Country of birth
+    maps_to:
+    - Demography.country_of_birth
+  - link_id: GRDR017
+    section: Socio-demographic
+    text: State or province of birth
+    alignment_note: No target; birthplace kept at country level
+  - link_id: birth_city
+    section: Socio-demographic
+    text: City of birth
+    alignment_note: No target; birthplace kept at country level
+  - link_id: GRDR018
+    section: Socio-demographic
+    text: Health insurance covered
+    maps_to:
+    - Demography.insurance_type
+  - link_id: GRDR019
+    section: Socio-demographic
+    text: Insurance type
+    maps_to:
+    - Demography.insurance_type
+  - link_id: GRDR020
+    section: Socio-demographic
+    text: Grade level
+    maps_to:
+    - Demography.educational_attainment
+    alignment_note: 'Close match: current grade rather than attainment'
+  - link_id: GRDR021
+    section: Socio-demographic
+    text: Participant education
+    maps_to:
+    - Demography.educational_attainment
+  - link_id: GRDR022
+    section: Socio-demographic
+    text: Mother's education
+    alignment_note: No target; parental education not modelled
+  - link_id: GRDR023
+    section: Socio-demographic
+    text: Father's education
+    alignment_note: No target; parental education not modelled
+  - link_id: GRDR024
+    section: Socio-demographic
+    text: Household income
+    maps_to:
+    - Demography.household_income_range
+  - link_id: GRDR025
+    section: Socio-demographic
+    text: Household size
+    maps_to:
+    - Demography.household_size
+  - link_id: GRDR051
+    section: Socio-demographic
+    text: Group-house size
+    alignment_note: No target
+  - link_id: GRDR026
+    section: Diagnosis
+    text: Rare disease diagnosis
+    maps_to:
+    - Diagnosis.condition_concept
+    alignment_note: GRDR maps to SNOMED CT; RAPID requires MONDO and keeps the SNOMED CT code in source_codings
+  - link_id: GRDR027
+    section: Diagnosis
+    text: Age at diagnosis
+    maps_to:
+    - Diagnosis.age_at_diagnosis
+  - link_id: GRDR028
+    section: Diagnosis
+    text: Age at symptom onset
+    maps_to:
+    - Condition.age_at_onset
+  - link_id: GRDR029
+    section: Diagnosis
+    text: Diagnostic tests
+    maps_to:
+    - Diagnosis.diagnosis_basis
+    alignment_note: 'Close match: GRDR lists tests (LOINC); RAPID records the basis'
+  - link_id: GRDR030
+    section: Family history and birth/reproductive
+    text: Family members with the same disease
+    maps_to:
+    - FamilyHistory.affected_with_same_disease
+  - link_id: GRDR031
+    section: Family history and birth/reproductive
+    text: Birth weight
+    maps_to:
+    - MeasurementObservation.value_quantity
+  - link_id: birth_weight_units
+    section: Family history and birth/reproductive
+    text: Birth weight units
+    maps_to:
+    - Quantity.unit
+  - link_id: GRDR032
+    section: Family history and birth/reproductive
+    text: Born at or near due date
+    maps_to:
+    - Person.gestational_age_at_birth
+    alignment_note: 'Close match: derived from gestational age'
+  - link_id: GRDR033
+    section: Family history and birth/reproductive
+    text: Weeks premature
+    maps_to:
+    - Person.gestational_age_at_birth
+  - link_id: GRDR052
+    section: Family history and birth/reproductive
+    text: Number of pregnancies
+    alignment_note: No target; reproductive history not modelled
+  - link_id: GRDR053
+    section: Family history and birth/reproductive
+    text: Number of live births
+    alignment_note: No target; reproductive history not modelled
+  - link_id: GRDR054
+    section: Family history and birth/reproductive
+    text: Number of living children
+    alignment_note: No target; reproductive history not modelled
+  - link_id: GRDR034
+    section: Anthropometric
+    text: Weight
+    maps_to:
+    - MeasurementObservation.value_quantity
+  - link_id: weight_units
+    section: Anthropometric
+    text: Weight units
+    maps_to:
+    - Quantity.unit
+  - link_id: GRDR035
+    section: Anthropometric
+    text: Age at weight
+    maps_to:
+    - MeasurementObservation.age_at_record
+  - link_id: GRDR036
+    section: Anthropometric
+    text: Height
+    maps_to:
+    - MeasurementObservation.value_quantity
+  - link_id: height_units
+    section: Anthropometric
+    text: Height units
+    maps_to:
+    - Quantity.unit
+  - link_id: GRDR037
+    section: Anthropometric
+    text: Age at height
+    maps_to:
+    - MeasurementObservation.age_at_record
+  - link_id: GRDR055
+    section: Patient-reported outcome
+    text: General health (PROMIS)
+    maps_to:
+    - QuestionnaireResponse.items
+    alignment_note: Standard instrument response
+  - link_id: GRDR056
+    section: Patient-reported outcome
+    text: Physical functioning (PROMIS)
+    maps_to:
+    - QuestionnaireResponse.items
+    alignment_note: Standard instrument response
+  - link_id: GRDR057
+    section: Patient-reported outcome
+    text: Pain interference (PROMIS)
+    maps_to:
+    - QuestionnaireResponse.items
+    alignment_note: Standard instrument response
+  - link_id: GRDR058
+    section: Patient-reported outcome
+    text: Fatigue (PROMIS)
+    maps_to:
+    - QuestionnaireResponse.items
+    alignment_note: Standard instrument response
+  - link_id: GRDR059
+    section: Patient-reported outcome
+    text: Depression (PROMIS)
+    maps_to:
+    - QuestionnaireResponse.items
+    alignment_note: Standard instrument response
+  - link_id: GRDR038
+    section: Medications, devices and health services
+    text: Current medications
+    maps_to:
+    - DrugExposure.drug_concept
+    alignment_note: RxNorm in both
+  - link_id: GRDR039
+    section: Medications, devices and health services
+    text: Medical foods or special diet
+    maps_to:
+    - DrugExposure.is_supplement
+    alignment_note: 'Close match: GRDR uses NDF-RT'
+  - link_id: GRDR040
+    section: Medications, devices and health services
+    text: Previous surgeries
+    maps_to:
+    - Procedure.procedure_concept
+    alignment_note: SNOMED CT in both
+  - link_id: GRDR060
+    section: Medications, devices and health services
+    text: Ever hospitalized for the disease
+    maps_to:
+    - Encounter.encounter_class
+    alignment_note: INPATIENT encounters
+  - link_id: GRDR041
+    section: Medications, devices and health services
+    text: Hospitalizations in past 12 months
+    maps_to:
+    - Encounter.encounter_class
+    alignment_note: INPATIENT encounters
+  - link_id: GRDR042
+    section: Medications, devices and health services
+    text: Assistive device
+    maps_to:
+    - Device.device_type
+    alignment_note: 'Close match: GRDR uses UMDNS'
+  - link_id: GRDR043
+    section: Clinical research and biospecimens
+    text: Past clinical trial participation
+    maps_to:
+    - Participant.clinical_trial_participation
+  - link_id: GRDR044
+    section: Clinical research and biospecimens
+    text: Current clinical trial participation
+    maps_to:
+    - Participant.clinical_trial_participation
+  - link_id: GRDR045
+    section: Clinical research and biospecimens
+    text: Willing to be contacted about research
+    maps_to:
+    - Consent.contact_for_research
+  - link_id: GRDR046
+    section: Clinical research and biospecimens
+    text: Willing to donate a biospecimen
+    maps_to:
+    - Consent.biospecimen_available
+    alignment_note: Close match
+  - link_id: GRDR047
+    section: Clinical research and biospecimens
+    text: Past biospecimen donation
+    maps_to:
+    - Specimen.available_for_research
+    alignment_note: Close match
+  - link_id: GRDR048
+    section: Clinical research and biospecimens
+    text: Biospecimen type
+    maps_to:
+    - Specimen.specimen_type
+  - link_id: biospecimen_location
+    section: Clinical research and biospecimens
+    text: Location of biospecimen donation
+    maps_to:
+    - Specimen.biobank
+    alignment_note: Listed on the published form as a second GRDR060
+  - link_id: preferred_communication
+    section: Communication and preferences
+    text: Preferred communication mode
+    maps_to:
+    - Demography.primary_language
+    alignment_note: 'Close match: language only'
+  - link_id: preferred_contact
+    section: Communication and preferences
+    text: Preferred contact method
+    alignment_note: No target; contact preferences stay with the registry
+  - link_id: GRDR002
+    section: Administrative
+    text: Participant identifier source
+    maps_to:
+    - Participant.external_identifiers
+  - link_id: GRDR003
+    section: Administrative
+    text: Source registry
+    maps_to:
+    - Entity.source_registry
+  - link_id: GRDR004
+    section: Administrative
+    text: Registry record date
+    maps_to:
+    - ParticipantRecord.record_date
