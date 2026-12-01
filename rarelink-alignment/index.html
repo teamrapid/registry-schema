@@ -1,0 +1,867 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://rapidteam.org/registry-schema/rarelink-alignment/">
+      
+      
+        <link rel="prev" href="../survey-alignment/">
+      
+      
+        <link rel="next" href="../governance/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>RareLink and RD-CDM - RAPID Registry Schema</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#alignment-with-rarelink-and-the-rd-cdm" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="RAPID Registry Schema" class="md-header__button md-logo" aria-label="RAPID Registry Schema" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RAPID Registry Schema
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              RareLink and RD-CDM
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/teamrapid/registry-schema" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    teamrapid/registry-schema
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="RAPID Registry Schema" class="md-nav__button md-logo" aria-label="RAPID Registry Schema" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    RAPID Registry Schema
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/teamrapid/registry-schema" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    teamrapid/registry-schema
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../terminology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Terminologies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../survey-alignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Survey alignment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RareLink and RD-CDM
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RareLink and RD-CDM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-they-are" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What they are
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-rapid-relates-to-them" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How RAPID relates to them
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-was-added-to-rapid-for-rd-cdm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What was added to RAPID for RD-CDM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#where-rapid-and-rd-cdm-code-things-differently" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where RAPID and RD-CDM code things differently
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-rapid-covers-that-rd-cdm-does-not" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What RAPID covers that RD-CDM does not
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Decisions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../governance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Governance metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../upstream/linkml-valuesets-meanings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upstream request (valuesets)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-they-are" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What they are
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-rapid-relates-to-them" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How RAPID relates to them
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-was-added-to-rapid-for-rd-cdm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What was added to RAPID for RD-CDM
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#where-rapid-and-rd-cdm-code-things-differently" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where RAPID and RD-CDM code things differently
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-rapid-covers-that-rd-cdm-does-not" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What RAPID covers that RD-CDM does not
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Decisions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="alignment-with-rarelink-and-the-rd-cdm">Alignment with RareLink and the RD-CDM</h1>
+<h2 id="what-they-are">What they are</h2>
+<p><strong>RD-CDM</strong>, the ontology-based Rare Disease Common Data Model, is a list of
+79 data elements (version 2.1.0) for rare disease registries. Each element
+has a code (SNOMED CT, LOINC, HPO, NCIT, or an HL7 FHIR or GA4GH element
+name), a value set, and its location in FHIR R4 and in the GA4GH Phenopacket
+Schema v2. It is published as a LinkML instance file in the
+<a href="https://github.com/BIH-CEI/rd-cdm"><code>rd-cdm</code></a> package and was described in
+<em>Scientific Data</em> (2025).</p>
+<p><strong>RareLink</strong> implements the RD-CDM as REDCap instruments, with a LinkML
+schema of the same sections, and exports REDCap records to HL7 FHIR
+(International Patient Summary and Genomics Reporting profiles) and to GA4GH
+Phenopackets. It is described in <em>npj Genomic Medicine</em>
+(<a href="https://www.nature.com/articles/s41525-025-00534-z">doi:10.1038/s41525-025-00534-z</a>;
+preprint on <a href="https://www.medrxiv.org/content/10.1101/2025.05.09.25327342">medRxiv</a>).
+Code: <a href="https://github.com/BIH-CEI/RareLink">https://github.com/BIH-CEI/RareLink</a>; documentation:
+<a href="https://rarelink.readthedocs.io">https://rarelink.readthedocs.io</a>.</p>
+<p>This alignment was made against <code>rd-cdm</code> 2.1.0 and <code>rarelink</code> 2.0.7, read
+from their PyPI releases.</p>
+<h2 id="how-rapid-relates-to-them">How RAPID relates to them</h2>
+<p>They do different jobs. RD-CDM says which facts a rare disease registry
+should record about one patient. The RAPID schema describes the data RAPID
+aggregates from several registry platforms, which includes RD-CDM's facts
+but also surveys, wearables, files, EEGs, media, biospecimens and care teams,
+and records where each fact came from.</p>
+<p>So RAPID does not adopt RareLink's structure (one REDCap record per patient,
+data elements named after their codes, such as <code>loinc_53034_5</code>). It keeps the
+BDCHM-style separate records, and instead makes sure <strong>every RD-CDM element
+has a home</strong> in the RAPID schema. That means a RareLink registry can be
+loaded into RAPID without losing anything, and a RAPID record can be exported
+to RD-CDM.</p>
+<p>The element-by-element crosswalk is
+<a href="https://github.com/teamrapid/registry-schema/blob/main/mappings/rd_cdm_to_rapid.sssom.tsv"><code>mappings/rd_cdm_to_rapid.sssom.tsv</code></a>,
+in SSSOM format: each RD-CDM element (<code>rdcdm:6.1.11</code>), its code, the RAPID
+<code>Class.slot</code> that holds it, and whether the match is exact or close.
+<code>tests/test_rd_cdm_crosswalk.py</code> checks that all 79 elements are mapped
+exactly once and that every target slot exists.</p>
+<h2 id="what-was-added-to-rapid-for-rd-cdm">What was added to RAPID for RD-CDM</h2>
+<table>
+<thead>
+<tr>
+<th>RD-CDM section</th>
+<th>Added to RAPID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 Personal information</td>
+<td><code>Person.date_of_birth</code> (YYYY, YYYY-MM or YYYY-MM-DD); <code>Demography.sex_at_birth</code>, <code>karyotypic_sex</code>, <code>gender_identity</code>, <code>country_of_birth</code></td>
+</tr>
+<tr>
+<td>3 Patient status</td>
+<td><code>Person.gestational_age_at_birth</code>; <code>Participant.age_category</code>, <code>undiagnosed_rare_disease</code></td>
+</tr>
+<tr>
+<td>4 Care pathway</td>
+<td><code>Encounter.encounter_status</code>; a rare disease specialist centre value in <code>EncounterClassEnum</code></td>
+</tr>
+<tr>
+<td>5 Disease</td>
+<td><code>Diagnosis.diagnosis_status</code> is now the FHIR verification status; <code>equivalent_codings</code> for Orphanet/OMIM/ICD; <code>onset_date</code>, <code>diagnosis_date</code></td>
+</tr>
+<tr>
+<td>6.1 Genetic findings</td>
+<td><code>GeneticTest.interpretation_progress</code>, <code>structural_variant_method</code>; <code>GeneticFinding.variant_description</code>, <code>interpretation_status</code>, <code>therapeutic_actionability</code>, <code>acmg_evidence_level</code>; more genomic source classes</td>
+</tr>
+<tr>
+<td>6.2 Phenotypic features</td>
+<td>HPO-bound <code>severity</code>, <code>temporal_pattern</code>, <code>modifiers</code>; ECO <code>evidence</code>; <code>causal_organism</code>; <code>age_at_resolution</code></td>
+</tr>
+<tr>
+<td>6.4 Family history</td>
+<td><code>FamilyHistory</code> class for relatives who are not enrolled; <code>Family.consanguinity</code>; <code>Participant.relationship_to_proband</code></td>
+</tr>
+<tr>
+<td>7 Consent</td>
+<td><code>policy_references</code>, <code>contact_for_research</code>, <code>data_reuse</code>, <code>biospecimen_available</code>, <code>biobank_link</code></td>
+</tr>
+<tr>
+<td>8 Disability</td>
+<td><code>DisabilityAssessment</code> with ICF codes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="where-rapid-and-rd-cdm-code-things-differently">Where RAPID and RD-CDM code things differently</h2>
+<p>These are deliberate, and each is recorded as <code>skos:closeMatch</code> in the
+crosswalk.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>RD-CDM</th>
+<th>RAPID</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sex, vital status, severity</td>
+<td>SNOMED CT</td>
+<td>OMOP concepts (from BDCHM), with RareLink's SNOMED CT codes as <code>exact_mappings</code></td>
+<td>Shared codes with BDCHM; the mappings make conversion mechanical</td>
+</tr>
+<tr>
+<td>Zygosity</td>
+<td>LOINC answer codes</td>
+<td>GENO</td>
+<td>GENO is an OBO ontology the term validator can check</td>
+</tr>
+<tr>
+<td>DNA change type</td>
+<td>LOINC answer codes</td>
+<td>Sequence Ontology</td>
+<td>as above</td>
+</tr>
+<tr>
+<td>Body site</td>
+<td>SNOMED CT body structure</td>
+<td>UBERON</td>
+<td>as above</td>
+</tr>
+<tr>
+<td>Units</td>
+<td>Units of Measurement Ontology (UO)</td>
+<td>UCUM codes</td>
+<td>UCUM is what labs and FHIR use</td>
+</tr>
+<tr>
+<td>Times</td>
+<td>dates</td>
+<td>age in days, with optional dates</td>
+<td>BDCHM convention; registries often share only offsets</td>
+</tr>
+</tbody>
+</table>
+<p>Where RAPID enumerations correspond to RD-CDM value sets, the RAPID value
+carries the RareLink code in <code>exact_mappings</code> (for example <code>ACMGClassificationEnum.PATHOGENIC</code>
+→ <code>LOINC:LA6668-3</code>). These codes were copied from RareLink's schema and then
+checked in BioPortal: 67 of 69 resolve, and the one SNOMED CT code that does
+not (<code>SNOMEDCT:184115007</code>, "sex unknown", used twice) was removed; see
+<a href="../terminology/#bioportal">terminology.md</a>.</p>
+<h2 id="what-rapid-covers-that-rd-cdm-does-not">What RAPID covers that RD-CDM does not</h2>
+<p>Instruments and custom surveys, diaries, journals, digital health
+technologies, EEG/EKG/ERG recordings, media files, documents, genomic data
+files, biospecimen details, care teams, addresses, medications, allergies,
+immunizations, and per-record data provenance. These come from the RAPID TA1
+data inventory.</p>
+<h2 id="decisions">Decisions</h2>
+<ul>
+<li><strong>Sex.</strong> RAPID keeps both BDCHM's administrative <code>sex</code> (OMOP) and RD-CDM's
+  <code>sex_at_birth</code> (SNOMED CT). A registry fills whichever it collects.</li>
+<li><strong>Vital status.</strong> <code>VitalStatusEnum</code> adds RD-CDM's <code>LOST_TO_FOLLOW_UP</code> and
+  <code>OPTED_OUT</code>, which BDCHM's OMOP value set lacks. RareLink's SNOMED CT code
+  for "lost to follow-up" (<code>SNOMEDCT:399307001</code>) checks out; its code for
+  "opted out" (<code>SNOMEDCT:185924006</code>) is not in SNOMED CT, so that value has no
+  mapping.</li>
+<li><strong>Export.</strong> A RAPID → RD-CDM/RareLink export, so RAPID data can use
+  RareLink's FHIR and Phenopackets converters, is a planned follow-up. The
+  crosswalk already defines the mapping it would implement.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

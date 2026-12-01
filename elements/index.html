@@ -1,0 +1,2646 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://rapidteam.org/registry-schema/elements/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../terminology/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Schema reference - RAPID Registry Schema</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#rapid-rare-disease-registry-schema" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="RAPID Registry Schema" class="md-header__button md-logo" aria-label="RAPID Registry Schema" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            RAPID Registry Schema
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Schema reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/teamrapid/registry-schema" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    teamrapid/registry-schema
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="RAPID Registry Schema" class="md-nav__button md-logo" aria-label="RAPID Registry Schema" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    RAPID Registry Schema
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/teamrapid/registry-schema" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    teamrapid/registry-schema
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema reference
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#schema-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schema Diagram
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#slots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Slots
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enumerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enumerations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Types
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#subsets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subsets
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../terminology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Terminologies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../survey-alignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Survey alignment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rarelink-alignment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    RareLink and RD-CDM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../governance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Governance metadata
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../upstream/linkml-valuesets-meanings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upstream request (valuesets)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#schema-diagram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Schema Diagram
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#slots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Slots
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enumerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enumerations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Types
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#subsets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subsets
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="rapid-rare-disease-registry-schema">RAPID Rare Disease Registry Schema</h1>
+<p>A LinkML data model for the patient-registry data aggregated under RAPID Technical Area 1 (TA1). It covers every data type listed in the "RAPID TA1 Registries &amp; Data Inventory" spreadsheet: standard instruments and custom surveys, self-reported and EHR-derived health information, digital health technologies, genetic tests and genomic files, demographics, diaries and journals, physiological signal recordings (EEG, EKG, ERG), documents, media, consent, biospecimens, pedigrees, care teams, mortality, address, diagnosis and medications.</p>
+<p>The model follows two reference models. From the BioData Catalyst Harmonized Model (BDCHM) it takes the Person / Participant / Demography split, the clinical event classes (Condition, Procedure, DrugExposure, Observation, Visit), age-in-days timing, File, Specimen and the OMOP-coded demographic value sets. From the LinkML Core Model for Clinical Data Collection (CMDR) it takes the Family / Relationship / proband pattern, Organization and the generic Entity base.</p>
+<p>Clinical concepts are carried as Concept objects ({id, label}). Where the vocabulary is an OBO ontology the id is bound to a value set with a LinkML <code>bindings</code> block, which linkml-term-validator checks against the ontology: MONDO for diseases, HPO for phenotypes and onset, UBERON for anatomy, SO for variant types and GENO for zygosity. Vocabularies with no ontology service the validator can use have a Concept subclass whose id pattern accepts only that vocabulary's codes: LOINC for laboratory tests, vital signs and instruments, RxNorm for medications, CVX for vaccines, SNOMED CT for procedures, allergens and diary symptoms, HGNC for genes and UCUM for units. Static value sets carry <code>meaning</code> mappings to DUO (data use), NCIT (roles, consent types, test types, ACMG classes), EDAM (file formats) and OMOP (value sets copied from BDCHM). The code as it arrived from the source system is kept separately in <code>source_codings</code>, so harmonisation never discards the original.</p>
+<p>URI: https://w3id.org/rapid/registry-schema</p>
+<p>Name: rapid_registry</p>
+<h2 id="schema-diagram">Schema Diagram</h2>
+<pre class="mermaid"><code>None</code></pre>
+<h2 id="classes">Classes</h2>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="CareTeamMember/">CareTeamMember</a></td>
+<td>One member of a care team</td>
+</tr>
+<tr>
+<td><a href="Concept/">Concept</a></td>
+<td>A reference to a term in a controlled vocabulary or ontology</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="ConditionCodeConcept/">ConditionCodeConcept</a></td>
+<td>A condition code: MONDO or HPO (preferred, ontology-checked), or SNOMED CT or...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="CvxConcept/">CvxConcept</a></td>
+<td>A CDC CVX vaccine code</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="HgncGeneConcept/">HgncGeneConcept</a></td>
+<td>A human gene, identified by its HGNC ID; the label is the approved symbol</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="ObservationCodeConcept/">ObservationCodeConcept</a></td>
+<td>An observation code in LOINC or SNOMED CT</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="LoincConcept/">LoincConcept</a></td>
+<td>A LOINC term, Part (LP) or Group (LG)</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="ProcedureCodeConcept/">ProcedureCodeConcept</a></td>
+<td>A procedure code in SNOMED CT or CPT</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="RxNormConcept/">RxNormConcept</a></td>
+<td>An RxNorm concept (ingredient, clinical drug or branded drug), identified by ...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="SnomedCtConcept/">SnomedCtConcept</a></td>
+<td>A SNOMED CT concept, identified by its SCTID</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="SubstanceConcept/">SubstanceConcept</a></td>
+<td>An allergen or other substance, coded in RxNorm or SNOMED CT</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="SymptomConcept/">SymptomConcept</a></td>
+<td>A symptom, coded in SNOMED CT (preferred for diaries, per the RAPID data inve...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="UcumUnitConcept/">UcumUnitConcept</a></td>
+<td>A unit of measure written as a UCUM code, e</td>
+</tr>
+<tr>
+<td><a href="ContactRole/">ContactRole</a></td>
+<td>A contact for a governance function, recorded as a role and an organization r...</td>
+</tr>
+<tr>
+<td><a href="DataReturnProvision/">DataReturnProvision</a></td>
+<td>What is returned to the contributing registry, and how</td>
+</tr>
+<tr>
+<td><a href="Entity/">Entity</a></td>
+<td>Any resource that has its own identifier</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DataInventoryEntry/">DataInventoryEntry</a></td>
+<td>Governance metadata for one contributed dataset, following the minimum fields...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Device/">Device</a></td>
+<td>A digital health technology, such as a wearable, that produces data</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Family/">Family</a></td>
+<td>A family unit recorded by a registry</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="FamilyRelationship/">FamilyRelationship</a></td>
+<td>A relationship between two participants, read as "relative is the &lt;relationsh...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Organization/">Organization</a></td>
+<td>A clinic, hospital, laboratory, advocacy group or registry operator</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Participant/">Participant</a></td>
+<td>A Person's enrolment in one registry</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="ParticipantRecord/">ParticipantRecord</a></td>
+<td>Anything recorded about one registry participant</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Address/">Address</a></td>
+<td>Coarse location of the participant</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="AllergyIntolerance/">AllergyIntolerance</a></td>
+<td>An allergy or intolerance (USCDI "Allergies and Intolerances")</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="CareTeam/">CareTeam</a></td>
+<td>The clinicians caring for a participant, recorded by the registry as qualifie...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Condition/">Condition</a></td>
+<td>A condition, problem or diagnosis entry from health information or the EHR (U...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Diagnosis/">Diagnosis</a></td>
+<td>A diagnosis of the disease, usually rare, that brought the participant to the...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Consent/">Consent</a></td>
+<td>A consent, assent or permission recorded by the registry, with the data use t...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DataFile/">DataFile</a></td>
+<td>Any file linked to a participant</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DocumentFile/">DocumentFile</a></td>
+<td>A document uploaded by a patient, caregiver, clinician or researcher, or rece...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="GenomicDataFile/">GenomicDataFile</a></td>
+<td>A raw or processed genomic data file (BAM, CRAM, VCF, FASTQ) linked to a part...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="MediaFile/">MediaFile</a></td>
+<td>An image, video or voice recording, such as a facial photograph, medical imag...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="PhysiologicalSignalRecording/">PhysiologicalSignalRecording</a></td>
+<td>An EEG, EKG/ECG or electroretinogram recording</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Death/">Death</a></td>
+<td>A report of the participant's death</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Demography/">Demography</a></td>
+<td>"General Information (Demographics +)"</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DeviceObservationSeries/">DeviceObservationSeries</a></td>
+<td>Data from a digital health technology over a period: either summarised values...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DiaryEntry/">DiaryEntry</a></td>
+<td>A symptom or activity diary entry</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DisabilityAssessment/">DisabilityAssessment</a></td>
+<td>Functioning and disability classified with the WHO International Classificati...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="DrugExposure/">DrugExposure</a></td>
+<td>A medication or supplement the participant took, whether from a survey, manua...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Encounter/">Encounter</a></td>
+<td>A healthcare encounter, as reported in the EHR or by the patient</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="FamilyHistory/">FamilyHistory</a></td>
+<td>What is known about one relative who is not themselves enrolled, as reported ...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="GeneticTest/">GeneticTest</a></td>
+<td>A clinical or research genetic test</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Immunization/">Immunization</a></td>
+<td>A vaccination (USCDI "Immunizations")</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="JournalEntry/">JournalEntry</a></td>
+<td>A free-text journal entry, typically produced by speech-to-text</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Observation/">Observation</a></td>
+<td>A generic observation that is not a laboratory result or vital sign, for exam...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="MeasurementObservation/">MeasurementObservation</a></td>
+<td>A laboratory test result or vital sign (USCDI "Laboratory" and "Vital Signs")...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="PhenotypicFeature/">PhenotypicFeature</a></td>
+<td>A sign or symptom coded to the Human Phenotype Ontology, including phenotype ...</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Procedure/">Procedure</a></td>
+<td>A procedure, treatment or therapy that is not a medication</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="QuestionnaireResponse/">QuestionnaireResponse</a></td>
+<td>One completed instrument or survey</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Specimen/">Specimen</a></td>
+<td>Information about a biospecimen held in a biobank</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Person/">Person</a></td>
+<td>The individual, independent of any one registry</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Questionnaire/">Questionnaire</a></td>
+<td>The definition of a standard instrument or a custom survey/form</td>
+</tr>
+<tr>
+<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="Registry/">Registry</a></td>
+<td>A patient registry, or registry platform, contributing data to RAPID (for exa...</td>
+</tr>
+<tr>
+<td><a href="GeneticFinding/">GeneticFinding</a></td>
+<td>One variant reported by a genetic test, with its interpretation</td>
+</tr>
+<tr>
+<td><a href="GoverningInstrument/">GoverningInstrument</a></td>
+<td>A source term, permission or agreement that governs a dataset</td>
+</tr>
+<tr>
+<td><a href="Quantity/">Quantity</a></td>
+<td>A value with a unit, following the BDCHM Quantity pattern</td>
+</tr>
+<tr>
+<td><a href="QuestionnaireItem/">QuestionnaireItem</a></td>
+<td>One question in a questionnaire</td>
+</tr>
+<tr>
+<td><a href="QuestionnaireResponseItem/">QuestionnaireResponseItem</a></td>
+<td>The answer to one questionnaire item</td>
+</tr>
+<tr>
+<td><a href="RecontactProvision/">RecontactProvision</a></td>
+<td>How participants in a dataset may be recontacted</td>
+</tr>
+<tr>
+<td><a href="RegistryDataset/">RegistryDataset</a></td>
+<td>A batch of registry data as delivered by one registry</td>
+</tr>
+</tbody>
+</table>
+<h2 id="slots">Slots</h2>
+<table>
+<thead>
+<tr>
+<th>Slot</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="access_approval_contact/">access_approval_contact</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="access_mode/">access_mode</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="acmg_classification/">acmg_classification</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="acmg_evidence_level/">acmg_evidence_level</a></td>
+<td>Strength of the ACMG/AMP evidence applied (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="activity/">activity</a></td>
+<td>Activity in the patient's or caregiver's words</td>
+</tr>
+<tr>
+<td><a href="address/">address</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="address_use/">address_use</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="addresses/">addresses</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="affected_status/">affected_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="affected_with_same_disease/">affected_with_same_disease</a></td>
+<td>Whether the relative has the participant's rare disease</td>
+</tr>
+<tr>
+<td><a href="age_at_death/">age_at_death</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_diagnosis/">age_at_diagnosis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_end/">age_at_end</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_enrollment/">age_at_enrollment</a></td>
+<td>Age in days at enrolment</td>
+</tr>
+<tr>
+<td><a href="age_at_onset/">age_at_onset</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_at_record/">age_at_record</a></td>
+<td>Age of the participant, in days, when the event occurred or the record starts...</td>
+</tr>
+<tr>
+<td><a href="age_at_resolution/">age_at_resolution</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="age_category/">age_category</a></td>
+<td>Age group at the time of data capture (RD-CDM 3</td>
+</tr>
+<tr>
+<td><a href="alignment_note/">alignment_note</a></td>
+<td>How the item maps, or why it has no target</td>
+</tr>
+<tr>
+<td><a href="allele_origin/">allele_origin</a></td>
+<td>Genomic source class (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="allergies/">allergies</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="anatomical_site/">anatomical_site</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="answer_type/">answer_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="assessment_instrument/">assessment_instrument</a></td>
+<td>Instrument used to derive the classification, if any</td>
+</tr>
+<tr>
+<td><a href="associated_condition/">associated_condition</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="associated_person/">associated_person</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="attribution_requirements/">attribution_requirements</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="authorized_outputs/">authorized_outputs</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="authorized_pathway/">authorized_pathway</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="available_for_research/">available_for_research</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="biobank/">biobank</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="biobank_link/">biobank_link</a></td>
+<td>Link to the sample's biobank record (RD-CDM 7</td>
+</tr>
+<tr>
+<td><a href="biobank_specimen_id/">biobank_specimen_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="biospecimen_available/">biospecimen_available</a></td>
+<td>A biological sample is available for research (RD-CDM 7</td>
+</tr>
+<tr>
+<td><a href="body_site/">body_site</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="care_site/">care_site</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="care_team/">care_team</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="care_teams/">care_teams</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="causal_organism/">causal_organism</a></td>
+<td>Organism causing the feature, where relevant</td>
+</tr>
+<tr>
+<td><a href="cause_of_death/">cause_of_death</a></td>
+<td>Cause of death as a MONDO disease</td>
+</tr>
+<tr>
+<td><a href="cause_of_death_known/">cause_of_death_known</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="channel_count/">channel_count</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="citations/">citations</a></td>
+<td>Publications describing the instrument (author, year, journal, DOI or PMID)</td>
+</tr>
+<tr>
+<td><a href="clinical_status/">clinical_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="clinical_trial_participation/">clinical_trial_participation</a></td>
+<td>Past or current clinical trial participation (GRDR043, GRDR044)</td>
+</tr>
+<tr>
+<td><a href="clinvar_variation_id/">clinvar_variation_id</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="comparator/">comparator</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="completion_status/">completion_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="condition_concept/">condition_concept</a></td>
+<td>The condition, preferably as MONDO or HPO</td>
+</tr>
+<tr>
+<td><a href="conditions/">conditions</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="confirmed_by_genetic_test/">confirmed_by_genetic_test</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="consanguinity/">consanguinity</a></td>
+<td>Whether the proband's parents are related by blood (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="consent_document/">consent_document</a></td>
+<td>The signed form, if stored (often a PDF)</td>
+</tr>
+<tr>
+<td><a href="consent_restrictions/">consent_restrictions</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="consent_status/">consent_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="consent_steward/">consent_steward</a></td>
+<td>Organization holding the authoritative consent record</td>
+</tr>
+<tr>
+<td><a href="consent_type/">consent_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="consent_version/">consent_version</a></td>
+<td>Version of the consent form or terms the participant agreed to</td>
+</tr>
+<tr>
+<td><a href="consents/">consents</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="contact_for_research/">contact_for_research</a></td>
+<td>Agrees to be contacted about research (RD-CDM 7</td>
+</tr>
+<tr>
+<td><a href="contact_point/">contact_point</a></td>
+<td>Functional mailbox or URL for the role</td>
+</tr>
+<tr>
+<td><a href="contains_bulk_sensitive_personal_data/">contains_bulk_sensitive_personal_data</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="contains_non_us_data/">contains_non_us_data</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="content/">content</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="contributing_organization/">contributing_organization</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="coordination_contact/">coordination_contact</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="copyright_notice/">copyright_notice</a></td>
+<td>Owner's copyright or licence notice for a third-party instrument, copied verb...</td>
+</tr>
+<tr>
+<td><a href="country/">country</a></td>
+<td>ISO 3166-1 alpha-2 country code</td>
+</tr>
+<tr>
+<td><a href="country_of_birth/">country_of_birth</a></td>
+<td>ISO 3166-1 alpha-2 or alpha-3 code for the country of birth (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="data_category/">data_category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="data_contributor/">data_contributor</a></td>
+<td>Organization that originates or contributes the data and holds the right to d...</td>
+</tr>
+<tr>
+<td><a href="data_file/">data_file</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="data_provenance/">data_provenance</a></td>
+<td>How the data reached the registry</td>
+</tr>
+<tr>
+<td><a href="data_return/">data_return</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="data_reuse/">data_reuse</a></td>
+<td>Consents to reuse of their data (RD-CDM 7</td>
+</tr>
+<tr>
+<td><a href="data_type_category/">data_type_category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="data_use_permission/">data_use_permission</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="date_of_birth/">date_of_birth</a></td>
+<td>Date of birth at whatever precision the registry may share: YYYY, YYYY-MM or ...</td>
+</tr>
+<tr>
+<td><a href="deaths/">deaths</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="deidentification_method/">deidentification_method</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="deidentification_status/">deidentification_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="delivery_mechanism/">delivery_mechanism</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="demographics/">demographics</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="derived_from/">derived_from</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="description/">description</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="device/">device</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="device_observation_series/">device_observation_series</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="device_type/">device_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="devices/">devices</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diagnoses/">diagnoses</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diagnosis_basis/">diagnosis_basis</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="diagnosis_date/">diagnosis_date</a></td>
+<td>RD-CDM 5</td>
+</tr>
+<tr>
+<td><a href="diagnosis_status/">diagnosis_status</a></td>
+<td>Verification status, as FHIR Condition</td>
+</tr>
+<tr>
+<td><a href="diary_entries/">diary_entries</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="disabilities/">disabilities</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="disease_focus/">disease_focus</a></td>
+<td>The disease or diseases the registry collects data on</td>
+</tr>
+<tr>
+<td><a href="disease_restriction/">disease_restriction</a></td>
+<td>Disease the DUO "disease-specific research" permission applies to</td>
+</tr>
+<tr>
+<td><a href="document_type/">document_type</a></td>
+<td>Kind of document, as FHIR DocumentReference</td>
+</tr>
+<tr>
+<td><a href="documents/">documents</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="dose/">dose</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="dose_number/">dose_number</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="drug_concept/">drug_concept</a></td>
+<td>RxNorm ingredient or clinical drug, where it can be coded</td>
+</tr>
+<tr>
+<td><a href="drug_exposures/">drug_exposures</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="drug_name_as_reported/">drug_name_as_reported</a></td>
+<td>The name exactly as the patient or source wrote it</td>
+</tr>
+<tr>
+<td><a href="duration/">duration</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="educational_attainment/">educational_attainment</a></td>
+<td>Highest education level, where collected</td>
+</tr>
+<tr>
+<td><a href="encounter/">encounter</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="encounter_class/">encounter_class</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="encounter_status/">encounter_status</a></td>
+<td>RD-CDM 4</td>
+</tr>
+<tr>
+<td><a href="encounters/">encounters</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="enrollment_date/">enrollment_date</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="entry_kind/">entry_kind</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="equivalent_codings/">equivalent_codings</a></td>
+<td>The same diagnosis in other disease vocabularies (Orphanet, OMIM, ICD-10-CM, ...</td>
+</tr>
+<tr>
+<td><a href="ethnicity/">ethnicity</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="evidence/">evidence</a></td>
+<td>Evidence for the observation, as ECO terms (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="excluded/">excluded</a></td>
+<td>True when the feature was looked for and found absent</td>
+</tr>
+<tr>
+<td><a href="external_identifiers/">external_identifiers</a></td>
+<td>Identifiers for the same record in other systems</td>
+</tr>
+<tr>
+<td><a href="families/">families</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="family_histories/">family_histories</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="family_relationships/">family_relationships</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="family_type/">family_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="file_format/">file_format</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="file_location/">file_location</a></td>
+<td>Where the file is stored (object store URI or DRS URI)</td>
+</tr>
+<tr>
+<td><a href="file_name/">file_name</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="file_size/">file_size</a></td>
+<td>Size in bytes</td>
+</tr>
+<tr>
+<td><a href="findings/">findings</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="firmware_version/">firmware_version</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="free_text/">free_text</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="frequency/">frequency</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gender_identity/">gender_identity</a></td>
+<td>Self-assigned gender (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="gene/">gene</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="genes_tested/">genes_tested</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="genetic_test/">genetic_test</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="genetic_tests/">genetic_tests</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="genomic_data_files/">genomic_data_files</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="gestational_age_at_birth/">gestational_age_at_birth</a></td>
+<td>Length of gestation at birth, in days (RD-CDM 3</td>
+</tr>
+<tr>
+<td><a href="governing_instruments/">governing_instruments</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="hgvs_c/">hgvs_c</a></td>
+<td>Coding DNA HGVS expression including transcript, e</td>
+</tr>
+<tr>
+<td><a href="hgvs_g/">hgvs_g</a></td>
+<td>Genomic HGVS expression</td>
+</tr>
+<tr>
+<td><a href="hgvs_p/">hgvs_p</a></td>
+<td>Protein HGVS expression</td>
+</tr>
+<tr>
+<td><a href="hipaa_status/">hipaa_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="household_income_range/">household_income_range</a></td>
+<td>Household income band as collected by the registry</td>
+</tr>
+<tr>
+<td><a href="household_size/">household_size</a></td>
+<td>Number of people in the household, where collected (GRDR025)</td>
+</tr>
+<tr>
+<td><a href="icf_codes/">icf_codes</a></td>
+<td>ICF category codes with qualifiers, e</td>
+</tr>
+<tr>
+<td><a href="id/">id</a></td>
+<td>Identifier of the record, unique within the dataset</td>
+</tr>
+<tr>
+<td><a href="immunizations/">immunizations</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="index_event/">index_event</a></td>
+<td>The event the registry uses as day 0 for any date-shifted or offset timings (...</td>
+</tr>
+<tr>
+<td><a href="indication/">indication</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="instrument_code/">instrument_code</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="instrument_type/">instrument_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="instrument_version/">instrument_version</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="insurance_type/">insurance_type</a></td>
+<td>Health insurance coverage type, where collected</td>
+</tr>
+<tr>
+<td><a href="intended_respondents/">intended_respondents</a></td>
+<td>Who the instrument is designed to be completed by</td>
+</tr>
+<tr>
+<td><a href="interpretation/">interpretation</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="interpretation_progress/">interpretation_progress</a></td>
+<td>Whether interpretation of the test is finished and the case solved (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="interpretation_status/">interpretation_status</a></td>
+<td>Whether the variant explains the diagnosis (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="inventory_entry/">inventory_entry</a></td>
+<td>The Data Inventory entry this batch is delivered under</td>
+</tr>
+<tr>
+<td><a href="inventory_maintenance_contact/">inventory_maintenance_contact</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="is_curated/">is_curated</a></td>
+<td>True when the result was abstracted by a curator from the raw report</td>
+</tr>
+<tr>
+<td><a href="is_proband/">is_proband</a></td>
+<td>True for the propositus/-a, the first affected family member to come to atten...</td>
+</tr>
+<tr>
+<td><a href="is_supplement/">is_supplement</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="item_code/">item_code</a></td>
+<td>LOINC question code, where the item has one</td>
+</tr>
+<tr>
+<td><a href="item_count/">item_count</a></td>
+<td>Number of items, where the items themselves are not listed</td>
+</tr>
+<tr>
+<td><a href="items/">items</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="journal_entries/">journal_entries</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="karyotypic_sex/">karyotypic_sex</a></td>
+<td>Chromosomal sex (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="label/">label</a></td>
+<td>The label the vocabulary assigns to the term</td>
+</tr>
+<tr>
+<td><a href="link_id/">link_id</a></td>
+<td>Identifier of the item, unique within its questionnaire</td>
+</tr>
+<tr>
+<td><a href="linkage_permitted/">linkage_permitted</a></td>
+<td>Whether the consent permits linkage across data contributors</td>
+</tr>
+<tr>
+<td><a href="manufacturer/">manufacturer</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="maps_to/">maps_to</a></td>
+<td>Schema classes or Class</td>
+</tr>
+<tr>
+<td><a href="md5sum/">md5sum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="measure/">measure</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="measured_attribute/">measured_attribute</a></td>
+<td>The biological attribute the observation measures, as an OBA term (e</td>
+</tr>
+<tr>
+<td><a href="measurement_category/">measurement_category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="measurements/">measurements</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="media_files/">media_files</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="media_type/">media_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="members/">members</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="modality/">modality</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="model/">model</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="modifiers/">modifiers</a></td>
+<td>HPO clinical modifiers such as laterality (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="mspi/">mspi</a></td>
+<td>Master Study Patient Index: the program-wide pseudonymous identifier minted b...</td>
+</tr>
+<tr>
+<td><a href="name/">name</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="notes/">notes</a></td>
+<td>Free-text comments</td>
+</tr>
+<tr>
+<td><a href="observation_type/">observation_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="observations/">observations</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="onset_category/">onset_category</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="onset_date/">onset_date</a></td>
+<td>RD-CDM 5</td>
+</tr>
+<tr>
+<td><a href="operated_by/">operated_by</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="organization/">organization</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="organization_type/">organization_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="organizations/">organizations</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="originating_organization/">originating_organization</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="overall_result/">overall_result</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="parent_specimen/">parent_specimen</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="participant/">participant</a></td>
+<td>The registry participant the record is about</td>
+</tr>
+<tr>
+<td><a href="participants/">participants</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="pedigree_file/">pedigree_file</a></td>
+<td>A pedigree drawing or file as supplied, if any</td>
+</tr>
+<tr>
+<td><a href="performing_laboratory/">performing_laboratory</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="permitted_recipients/">permitted_recipients</a></td>
+<td>Who may receive the data, including onward-sharing permissions</td>
+</tr>
+<tr>
+<td><a href="permitted_uses/">permitted_uses</a></td>
+<td>Permitted purposes, in DUO terms</td>
+</tr>
+<tr>
+<td><a href="permitted_uses_description/">permitted_uses_description</a></td>
+<td>Permitted purposes not expressible in DUO</td>
+</tr>
+<tr>
+<td><a href="persistent_identifier/">persistent_identifier</a></td>
+<td>Persistent identifier of the dataset or release</td>
+</tr>
+<tr>
+<td><a href="persons/">persons</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="phenotype/">phenotype</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="phenotypes_at_sequencing/">phenotypes_at_sequencing</a></td>
+<td>HPO phenotype list recorded when the sample was sequenced</td>
+</tr>
+<tr>
+<td><a href="phenotypic_features/">phenotypic_features</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="physiological_recordings/">physiological_recordings</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="policy_references/">policy_references</a></td>
+<td>Policies the consent refers to (RD-CDM 7</td>
+</tr>
+<tr>
+<td><a href="postal_code/">postal_code</a></td>
+<td>Postal code</td>
+</tr>
+<tr>
+<td><a href="primary_language/">primary_language</a></td>
+<td>ISO 639-1 language code</td>
+</tr>
+<tr>
+<td><a href="privacy_risk_assessment/">privacy_risk_assessment</a></td>
+<td>Determination and basis of any combined-data privacy risk assessment</td>
+</tr>
+<tr>
+<td><a href="probands/">probands</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="procedure_concept/">procedure_concept</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="procedures/">procedures</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="provenance/">provenance</a></td>
+<td>How and from what source the data were collected, enough to identify the cont...</td>
+</tr>
+<tr>
+<td><a href="publisher/">publisher</a></td>
+<td>Organization that maintains the instrument or survey</td>
+</tr>
+<tr>
+<td><a href="qualified_for_disease/">qualified_for_disease</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="quantity/">quantity</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="questionnaire/">questionnaire</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="questionnaire_responses/">questionnaire_responses</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="questionnaires/">questionnaires</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="race/">race</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="range_high/">range_high</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="range_low/">range_low</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="reaction/">reaction</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="recontact/">recontact</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="recontact_pathway/">recontact_pathway</a></td>
+<td>The authorized pathway for recontact, if permitted</td>
+</tr>
+<tr>
+<td><a href="recontact_permitted/">recontact_permitted</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="record_date/">record_date</a></td>
+<td>Calendar date of the event, if the registry shares dates</td>
+</tr>
+<tr>
+<td><a href="record_status/">record_status</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="reference/">reference</a></td>
+<td>Identifier or citation for the instrument (never its confidential text)</td>
+</tr>
+<tr>
+<td><a href="reference_genome/">reference_genome</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="registries/">registries</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="registry/">registry</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="registry_platform/">registry_platform</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="relationship/">relationship</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="relationship_to_participant/">relationship_to_participant</a></td>
+<td>Set when the condition is family history, i</td>
+</tr>
+<tr>
+<td><a href="relationship_to_proband/">relationship_to_proband</a></td>
+<td>How this participant is related to the family's proband (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative/">relative</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="relative_age/">relative_age</a></td>
+<td>Current age in years (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_age_at_death/">relative_age_at_death</a></td>
+<td>Age at death in years (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_cause_of_death/">relative_cause_of_death</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_conditions/">relative_conditions</a></td>
+<td>Conditions the relative has or had (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_date_of_birth/">relative_date_of_birth</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_deceased/">relative_deceased</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_pseudonym/">relative_pseudonym</a></td>
+<td>Pseudonym for the relative, stable across the family's records (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="relative_sex/">relative_sex</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="report_file/">report_file</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="reported_by_role/">reported_by_role</a></td>
+<td>Who supplied or completed the data</td>
+</tr>
+<tr>
+<td><a href="restrictions/">restrictions</a></td>
+<td>Consent, use, security, retention and withdrawal restrictions</td>
+</tr>
+<tr>
+<td><a href="retained_at_source/">retained_at_source</a></td>
+<td>True when the file stays with the data contributor and only its metadata is s...</td>
+</tr>
+<tr>
+<td><a href="retention_period/">retention_period</a></td>
+<td>Retention period set by the strictest applicable term</td>
+</tr>
+<tr>
+<td><a href="role/">role</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="route/">route</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="safeguards/">safeguards</a></td>
+<td>Safeguards that apply to access</td>
+</tr>
+<tr>
+<td><a href="sampling_interval/">sampling_interval</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="sampling_rate_hz/">sampling_rate_hz</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="section/">section</a></td>
+<td>Section or module of the instrument the item belongs to</td>
+</tr>
+<tr>
+<td><a href="sequencing_strategy/">sequencing_strategy</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="severity/">severity</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="severity_score/">severity_score</a></td>
+<td>Severity on the scale the diary uses (record the scale in notes)</td>
+</tr>
+<tr>
+<td><a href="sex/">sex</a></td>
+<td>Administrative sex, coded as in BDCHM (OMOP)</td>
+</tr>
+<tr>
+<td><a href="sex_at_birth/">sex_at_birth</a></td>
+<td>Sex assigned at birth (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="signed_by_role/">signed_by_role</a></td>
+<td>Who gave consent (the patient, a parent, a legal guardian)</td>
+</tr>
+<tr>
+<td><a href="source_audio/">source_audio</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="source_codings/">source_codings</a></td>
+<td>The codes as they arrived from the source system (for example ICD-10-CM, SNOM...</td>
+</tr>
+<tr>
+<td><a href="source_registry/">source_registry</a></td>
+<td>Registry the record was received from</td>
+</tr>
+<tr>
+<td><a href="source_url/">source_url</a></td>
+<td>Where the instrument or its documentation is published</td>
+</tr>
+<tr>
+<td><a href="specialty/">specialty</a></td>
+<td>Specialty, ideally as a NUCC provider taxonomy code</td>
+</tr>
+<tr>
+<td><a href="species/">species</a></td>
+<td>NCBI Taxonomy term for the species</td>
+</tr>
+<tr>
+<td><a href="specimen/">specimen</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="specimen_type/">specimen_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="specimens/">specimens</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="state_or_region/">state_or_region</a></td>
+<td>ISO 3166-2 subdivision code, where collected</td>
+</tr>
+<tr>
+<td><a href="still_taking/">still_taking</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="structural_variant_method/">structural_variant_method</a></td>
+<td>Method used to analyse structural variants (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="substance/">substance</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="summary_statistic/">summary_statistic</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="summary_value/">summary_value</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="symptom/">symptom</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="temporal_pattern/">temporal_pattern</a></td>
+<td>HPO temporal pattern term (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="terms_of_use/">terms_of_use</a></td>
+<td>How the instrument's content may be reused, in brief, e</td>
+</tr>
+<tr>
+<td><a href="test_type/">test_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="text/">text</a></td>
+<td>The item's wording, or for an alignment of someone else's instrument, a short...</td>
+</tr>
+<tr>
+<td><a href="therapeutic_actionability/">therapeutic_actionability</a></td>
+<td>RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="third_party_owned/">third_party_owned</a></td>
+<td>True for an instrument owned by a third party (e</td>
+</tr>
+<tr>
+<td><a href="transcription_method/">transcription_method</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="undiagnosed_rare_disease/">undiagnosed_rare_disease</a></td>
+<td>True when the participant is in the registry without an established rare dise...</td>
+</tr>
+<tr>
+<td><a href="unit/">unit</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="url/">url</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="vaccine/">vaccine</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="valid_from/">valid_from</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="valid_to/">valid_to</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_boolean/">value_boolean</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_concept/">value_concept</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_date/">value_date</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_decimal/">value_decimal</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_integer/">value_integer</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_quantity/">value_quantity</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="value_string/">value_string</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="variant_description/">variant_description</a></td>
+<td>The variant as written in the source, when it is not a validated HGVS express...</td>
+</tr>
+<tr>
+<td><a href="variant_type/">variant_type</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="version/">version</a></td>
+<td>Version identifier, for a versioned release</td>
+</tr>
+<tr>
+<td><a href="video_retained/">video_retained</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="vital_status/">vital_status</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="vocabulary_version/">vocabulary_version</a></td>
+<td>Release of the vocabulary the code was taken from, where known</td>
+</tr>
+<tr>
+<td><a href="withdrawal_date/">withdrawal_date</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="year_of_birth/">year_of_birth</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="year_of_death/">year_of_death</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="zygosity/">zygosity</a></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="enumerations">Enumerations</h2>
+<table>
+<thead>
+<tr>
+<th>Enumeration</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="AccessModeEnum/">AccessModeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ACMGClassificationEnum/">ACMGClassificationEnum</a></td>
+<td>ACMG/AMP five-tier variant classification, bound to NCIT</td>
+</tr>
+<tr>
+<td><a href="ACMGEvidenceLevelEnum/">ACMGEvidenceLevelEnum</a></td>
+<td>ACMG/AMP evidence strength, LOINC 93044-6 answers (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="AddressUseEnum/">AddressUseEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AffectedStatusEnum/">AffectedStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="AgeCategoryEnum/">AgeCategoryEnum</a></td>
+<td>Age group at data capture (RD-CDM 3</td>
+</tr>
+<tr>
+<td><a href="AlleleOriginEnum/">AlleleOriginEnum</a></td>
+<td>Genomic source class of a variant</td>
+</tr>
+<tr>
+<td><a href="AnatomyTerm/">AnatomyTerm</a></td>
+<td>Anatomical entities from UBERON</td>
+</tr>
+<tr>
+<td><a href="AnswerTypeEnum/">AnswerTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="BiologicalAttributeTerm/">BiologicalAttributeTerm</a></td>
+<td>Measurable biological attributes from the Ontology of Biological Attributes (...</td>
+</tr>
+<tr>
+<td><a href="CareTeamRoleEnum/">CareTeamRoleEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ClinicalModifierTerm/">ClinicalModifierTerm</a></td>
+<td>HPO clinical modifiers (laterality, triggers, pattern of distribution, etc</td>
+</tr>
+<tr>
+<td><a href="ClinicalStatusEnum/">ClinicalStatusEnum</a></td>
+<td>Clinical status, following FHIR Condition</td>
+</tr>
+<tr>
+<td><a href="ClinicalTrialParticipationEnum/">ClinicalTrialParticipationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="CompletionStatusEnum/">CompletionStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ConditionSeverityEnum/">ConditionSeverityEnum</a></td>
+<td>Severity as OMOP concepts (copied from BDCHM ConditionSeverityEnum)</td>
+</tr>
+<tr>
+<td><a href="ConditionTerm/">ConditionTerm</a></td>
+<td>Harmonised condition codes: a MONDO disease or an HPO phenotypic abnormality</td>
+</tr>
+<tr>
+<td><a href="ConsentStatusEnum/">ConsentStatusEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ConsentTypeEnum/">ConsentTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DataCategoryEnum/">DataCategoryEnum</a></td>
+<td>The data types in the RAPID TA1 Registries &amp; Data Inventory</td>
+</tr>
+<tr>
+<td><a href="DataProvenanceEnum/">DataProvenanceEnum</a></td>
+<td>How a piece of data reached the registry</td>
+</tr>
+<tr>
+<td><a href="DataUseEnum/">DataUseEnum</a></td>
+<td>Data use permissions and modifiers from the Data Use Ontology (DUO): the BDCH...</td>
+</tr>
+<tr>
+<td><a href="DeidentificationMethodEnum/">DeidentificationMethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DeidentificationStatusEnum/">DeidentificationStatusEnum</a></td>
+<td>HIPAA status of a single file; the dataset-level status is DataInventoryEntry</td>
+</tr>
+<tr>
+<td><a href="DeviceTypeEnum/">DeviceTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiagnosisBasisEnum/">DiagnosisBasisEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiagnosisStatusEnum/">DiagnosisStatusEnum</a></td>
+<td>Verification status of a diagnosis: the FHIR Condition</td>
+</tr>
+<tr>
+<td><a href="DiaryEntryKindEnum/">DiaryEntryKindEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="DiseaseTerm/">DiseaseTerm</a></td>
+<td>Human diseases from MONDO</td>
+</tr>
+<tr>
+<td><a href="DrugRouteEnum/">DrugRouteEnum</a></td>
+<td>Common routes of administration as OMOP concepts (a subset of BDCHM DrugRoute...</td>
+</tr>
+<tr>
+<td><a href="EducationalAttainmentEnum/">EducationalAttainmentEnum</a></td>
+<td>Highest level of education completed, from the LinkML valuesets EducationalAt...</td>
+</tr>
+<tr>
+<td><a href="EncounterClassEnum/">EncounterClassEnum</a></td>
+<td>Encounter class</td>
+</tr>
+<tr>
+<td><a href="EncounterStatusEnum/">EncounterStatusEnum</a></td>
+<td>FHIR R4 Encounter</td>
+</tr>
+<tr>
+<td><a href="EthnicityEnum/">EthnicityEnum</a></td>
+<td>US OMB ethnicity categories as OMOP concepts (copied from BDCHM EthnicityEnum...</td>
+</tr>
+<tr>
+<td><a href="EvidenceTerm/">EvidenceTerm</a></td>
+<td>Evidence types from the Evidence and Conclusion Ontology</td>
+</tr>
+<tr>
+<td><a href="FamilyHistoryStatusEnum/">FamilyHistoryStatusEnum</a></td>
+<td>FHIR FamilyMemberHistory</td>
+</tr>
+<tr>
+<td><a href="FamilyRelationshipEnum/">FamilyRelationshipEnum</a></td>
+<td>Relationship of a relative to the participant, read "the relative is the &lt;val...</td>
+</tr>
+<tr>
+<td><a href="FamilyTypeEnum/">FamilyTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="FileFormatEnum/">FileFormatEnum</a></td>
+<td>File formats, bound to EDAM where EDAM has a term</td>
+</tr>
+<tr>
+<td><a href="GenderIdentityEnum/">GenderIdentityEnum</a></td>
+<td>Gender identity (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="GeneticTestResultEnum/">GeneticTestResultEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GeneticTestTypeEnum/">GeneticTestTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="GoverningInstrumentTypeEnum/">GoverningInstrumentTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="HipaaStatusEnum/">HipaaStatusEnum</a></td>
+<td>HIPAA classification of a dataset, as the RAPID Data Inventory records it</td>
+</tr>
+<tr>
+<td><a href="InstrumentTypeEnum/">InstrumentTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="InterpretationEnum/">InterpretationEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="InterpretationProgressStatusEnum/">InterpretationProgressStatusEnum</a></td>
+<td>GA4GH Phenopackets Interpretation</td>
+</tr>
+<tr>
+<td><a href="InterpretationStatusEnum/">InterpretationStatusEnum</a></td>
+<td>GA4GH Phenopackets GenomicInterpretation</td>
+</tr>
+<tr>
+<td><a href="KaryotypicSexEnum/">KaryotypicSexEnum</a></td>
+<td>Chromosomal sex (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="MeasurementCategoryEnum/">MeasurementCategoryEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="MediaContentEnum/">MediaContentEnum</a></td>
+<td>What a media file shows, from the inventory's open questions</td>
+</tr>
+<tr>
+<td><a href="MediaTypeEnum/">MediaTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="OnsetTerm/">OnsetTerm</a></td>
+<td>Age-of-onset categories from the HPO Onset branch</td>
+</tr>
+<tr>
+<td><a href="OrganismTerm/">OrganismTerm</a></td>
+<td>Organisms from NCBI Taxonomy</td>
+</tr>
+<tr>
+<td><a href="OrganizationTypeEnum/">OrganizationTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="PhenotypeSeverityTerm/">PhenotypeSeverityTerm</a></td>
+<td>Severity terms from the HPO Severity branch</td>
+</tr>
+<tr>
+<td><a href="PhenotypeTerm/">PhenotypeTerm</a></td>
+<td>Phenotypic abnormalities from the Human Phenotype Ontology</td>
+</tr>
+<tr>
+<td><a href="PhysiologicalSignalModalityEnum/">PhysiologicalSignalModalityEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="QuantityComparatorEnum/">QuantityComparatorEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="RaceEnum/">RaceEnum</a></td>
+<td>US OMB race categories as OMOP concepts (copied from BDCHM RaceEnum)</td>
+</tr>
+<tr>
+<td><a href="RapidDataTypeEnum/">RapidDataTypeEnum</a></td>
+<td>Data types the RAPID data rights table assigns rights to</td>
+</tr>
+<tr>
+<td><a href="ReferenceGenomeEnum/">ReferenceGenomeEnum</a></td>
+<td>exact_mappings give the LOINC 62374-4 answer codes RareLink 2</td>
+</tr>
+<tr>
+<td><a href="RegistryPlatformEnum/">RegistryPlatformEnum</a></td>
+<td>Registry platforms listed in the RAPID TA1 data inventory</td>
+</tr>
+<tr>
+<td><a href="ReporterRoleEnum/">ReporterRoleEnum</a></td>
+<td>Who completed or supplied the data</td>
+</tr>
+<tr>
+<td><a href="SexAtBirthEnum/">SexAtBirthEnum</a></td>
+<td>Sex assigned at birth (RD-CDM 2</td>
+</tr>
+<tr>
+<td><a href="SexEnum/">SexEnum</a></td>
+<td>Sex, as OMOP concepts (copied from BDCHM SexEnum)</td>
+</tr>
+<tr>
+<td><a href="SpecimenTypeEnum/">SpecimenTypeEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="StructuralVariantMethodEnum/">StructuralVariantMethodEnum</a></td>
+<td>Structural variant analysis method, LOINC 81304-8 answers (RD-CDM 6</td>
+</tr>
+<tr>
+<td><a href="SummaryStatisticEnum/">SummaryStatisticEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="TemporalPatternTerm/">TemporalPatternTerm</a></td>
+<td>Temporal pattern terms from HPO</td>
+</tr>
+<tr>
+<td><a href="TherapeuticActionabilityEnum/">TherapeuticActionabilityEnum</a></td>
+<td>GA4GH Phenopackets VariantInterpretation</td>
+</tr>
+<tr>
+<td><a href="TranscriptionMethodEnum/">TranscriptionMethodEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="VariantTypeTerm/">VariantTypeTerm</a></td>
+<td>Variant types from the Sequence Ontology</td>
+</tr>
+<tr>
+<td><a href="VitalStatusEnum/">VitalStatusEnum</a></td>
+<td>Vital status as OMOP concepts (copied from BDCHM VitalStatusEnum)</td>
+</tr>
+<tr>
+<td><a href="YesNoUnknownEnum/">YesNoUnknownEnum</a></td>
+<td></td>
+</tr>
+<tr>
+<td><a href="ZygosityTerm/">ZygosityTerm</a></td>
+<td>Zygosity terms from GENO</td>
+</tr>
+</tbody>
+</table>
+<h2 id="types">Types</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="Boolean/">Boolean</a></td>
+<td>A binary (true or false) value</td>
+</tr>
+<tr>
+<td><a href="Curie/">Curie</a></td>
+<td>a compact URI</td>
+</tr>
+<tr>
+<td><a href="Date/">Date</a></td>
+<td>a date (year, month and day) in an idealized calendar</td>
+</tr>
+<tr>
+<td><a href="DateOrDatetime/">DateOrDatetime</a></td>
+<td>Either a date or a datetime</td>
+</tr>
+<tr>
+<td><a href="Datetime/">Datetime</a></td>
+<td>The combination of a date and time</td>
+</tr>
+<tr>
+<td><a href="Decimal/">Decimal</a></td>
+<td>A real number with arbitrary precision that conforms to the xsd:decimal speci...</td>
+</tr>
+<tr>
+<td><a href="Double/">Double</a></td>
+<td>A real number that conforms to the xsd:double specification</td>
+</tr>
+<tr>
+<td><a href="Float/">Float</a></td>
+<td>A real number that conforms to the xsd:float specification</td>
+</tr>
+<tr>
+<td><a href="Integer/">Integer</a></td>
+<td>An integer</td>
+</tr>
+<tr>
+<td><a href="Jsonpath/">Jsonpath</a></td>
+<td>A string encoding a JSON Path</td>
+</tr>
+<tr>
+<td><a href="Jsonpointer/">Jsonpointer</a></td>
+<td>A string encoding a JSON Pointer</td>
+</tr>
+<tr>
+<td><a href="Ncname/">Ncname</a></td>
+<td>Prefix part of CURIE</td>
+</tr>
+<tr>
+<td><a href="Nodeidentifier/">Nodeidentifier</a></td>
+<td>A URI, CURIE or BNODE that represents a node in a model</td>
+</tr>
+<tr>
+<td><a href="Objectidentifier/">Objectidentifier</a></td>
+<td>A URI or CURIE that represents an object in the model</td>
+</tr>
+<tr>
+<td><a href="Sparqlpath/">Sparqlpath</a></td>
+<td>A string encoding a SPARQL Property Path</td>
+</tr>
+<tr>
+<td><a href="String/">String</a></td>
+<td>A character string</td>
+</tr>
+<tr>
+<td><a href="Time/">Time</a></td>
+<td>A time object represents a (local) time of day, independent of any particular...</td>
+</tr>
+<tr>
+<td><a href="Uri/">Uri</a></td>
+<td>a complete URI</td>
+</tr>
+<tr>
+<td><a href="Uriorcurie/">Uriorcurie</a></td>
+<td>a URI or a CURIE</td>
+</tr>
+</tbody>
+</table>
+<h2 id="subsets">Subsets</h2>
+<table>
+<thead>
+<tr>
+<th>Subset</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
